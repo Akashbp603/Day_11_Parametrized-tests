@@ -1,2 +1,2 @@
 def test_ci_demo():
-    assert 1 + 1 == 3
+    assert 10 + 10 == 30
